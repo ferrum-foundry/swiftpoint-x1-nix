@@ -6,7 +6,7 @@
 
 let
   currentStableVersion = "3.2.1.0";
-  currentBetaVersion = "3.2.1.0";
+  currentBetaVersion = "3.2.1.492";
   channels = [
     "stable"
     "beta"
